@@ -1,0 +1,12 @@
+#analyzer-badge {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: black;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    z-index: 999999;
+    font-size: 12px;
+  }
+  
